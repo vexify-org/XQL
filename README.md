@@ -115,7 +115,9 @@ WHERE 的判定语句直接生成在 `for` 循环体内，SELECT 的投影同理
 另外两个不起眼但值钱的细节：
 
 - **结果默认不拷贝**。命中 7.2 万行时逐行 `{...row}` 要占掉整个查询的大半时间
-  （这一项就是 OR 从 5.7 倍降到持平的关键）。需要防护时用 `{ copy: true }`。
+  （这一项就是 OR 从 5.7 倍降到持平的关键）。需要防护时用 `{ copy: true }`
+  （`xql(sql, { copy: true })`、`xql(sql, rows, { copy: true })` 或
+  `collection.query(sql, { copy: true })` 均可）。
 - **排序不用 `localeCompare`**。它是 locale 感知的，6.8 万行排序要调 ~110 万次，
   比朴素 `<`/`>` 多一个量级。
 
@@ -157,11 +159,13 @@ users.insert({ name: 'eve', age: 30 });
 ## 目录
 
 ```
-index.js        公开 API
+index.js          公开 API
 src/tokenizer.js  词法
 src/parser.js     递归下降 → 扁平 AST
 src/compiler.js   AST → JS 源码 → new Function
-test/xql.test.js  70 项语义测试
+src/index-store.js hash / range 索引
+src/jsql.js       JSQL 只读适配
+test/xql.test.js  76 项语义测试
 bench.js          对照手写循环的基准
 ```
 

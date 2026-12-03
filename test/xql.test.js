@@ -162,6 +162,25 @@ console.log('\n--- 编译缓存 ---');
 }
 
 // ----------------------------------------------------------------
+console.log('\n--- copy 防护（默认返回内部行引用）---');
+{
+  const rows = [{ id: 1 }, { id: 2 }];
+  const raw = xql('FROM cp', { cp: rows });
+  ok('默认不拷贝：返回内部行引用', raw[0] === rows[0]);
+  const inScope = xql('FROM cp', { cp: rows, copy: true });
+  ok('scope 里带 copy:true → 返回副本', inScope[0] !== rows[0] && eq(inScope, rows));
+  const third = xql('FROM cp', rows, { copy: true });
+  ok('第三参数 copy:true 生效', third[0] !== rows[0] && eq(third, rows));
+  xql.load('cpg', rows);
+  const global = xql('FROM cpg', { copy: true });
+  ok('全局集合 + { copy: true } 生效', global[0] !== rows[0] && eq(global, rows));
+  const c = new Collection('cpc', rows);
+  ok('Collection.query 支持 copy', c.query('FROM cpc', { copy: true })[0] !== rows[0]);
+  const fn = compile('FROM cp', { copy: true });
+  ok('compile 接受 copy 选项', fn(rows)[0] !== rows[0] && eq(fn(rows), rows));
+}
+
+// ----------------------------------------------------------------
 console.log('\n--- Collection 封装 ---');
 {
   const c = new Collection('t', [{ v: 1 }, { v: 2 }, { v: 3 }]);
