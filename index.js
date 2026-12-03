@@ -184,7 +184,7 @@ xql.index = index;
 xql.Collection = Collection;
 xql.clearCache = () => { const n = _cache.size; _cache.clear(); return n; };
 xql.cacheSize = () => _cache.size;
-xql.version = '0.3.0';
+xql.version = '0.3.1';
 xql.fromJSQL = fromJSQL;
 
 module.exports = { xql, Collection, compile, parse, load, collection, index, fromJSQL };

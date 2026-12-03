@@ -1,6 +1,6 @@
 {
   "name": "@vexify/xql",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "XQL — eXtend Query Language. Extends SQL over documents with the speed of hand-written JS (compiled to closures/code, no AST walking).",
   "main": "index.js",
   "files": [
