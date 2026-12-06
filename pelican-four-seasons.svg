@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="740" viewBox="0 0 1200 740" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">四季鹈鹕骑自行车</title>
+  <desc id="svgDesc">春樱、夏晴、秋叶、冬雪四个场景中，一只鹈鹕骑着红色自行车。</desc>
+
+  <defs>
+    <linearGradient id="titleBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a223d"/>
+      <stop offset="0.5" stop-color="#4a3d68"/>
+      <stop offset="1" stop-color="#2a223d"/>
+    </linearGradient>
+
+    <linearGradient id="skySpring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffeef6"/>
+      <stop offset="1" stop-color="#ffd2e5"/>
+    </linearGradient>
+    <linearGradient id="skySummer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6ec8f2"/>
+      <stop offset="1" stop-color="#d9f4ff"/>
+    </linearGradient>
+    <linearGradient id="skyAutumn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd39a"/>
+      <stop offset="1" stop-color="#ffb072"/>
+    </linearGradient>
+    <linearGradient id="skyWinter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16263d"/>
+      <stop offset="1" stop-color="#44658f"/>
+    </linearGradient>
+
+    <linearGradient id="groundSpring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8d96c"/>
+      <stop offset="1" stop-color="#7cc247"/>
+    </linearGradient>
+    <linearGradient id="groundSummer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6cc24a"/>
+      <stop offset="1" stop-color="#3f9c33"/>
+    </linearGradient>
+    <linearGradient id="groundAutumn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9a05b"/>
+      <stop offset="1" stop-color="#b47a3c"/>
+    </linearGradient>
+    <linearGradient id="groundWinter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2f8ff"/>
+      <stop offset="1" stop-color="#d5e4f4"/>
+    </linearGradient>
+
+    <g id="blossom">
+      <circle cy="-6" r="4.2"/>
+      <circle cx="5.7" cy="-1.9" r="4.2"/>
+      <circle cx="3.5" cy="4.9" r="4.2"/>
+      <circle cx="-3.5" cy="4.9" r="4.2"/>
+      <circle cx="-5.7" cy="-1.9" r="4.2"/>
+      <circle r="2.4" fill="#f48fb1"/>
+    </g>
+
+    <g id="leaf">
+      <path d="M0,0 C 6,-12 20,-14 28,-4 C 20,8 6,10 0,0 Z"/>
+      <path d="M3,-1 C 10,-3 18,-4 25,-3" fill="none" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/>
+    </g>
+
+    <g id="snowflake">
+      <line x1="0" y1="-8" x2="0" y2="8"/>
+      <line x1="-7" y1="-4" x2="7" y2="4"/>
+      <line x1="-7" y1="4" x2="7" y2="-4"/>
+    </g>
+
+    <g id="pelican-bike">
+      <ellipse cx="126" cy="203" rx="98" ry="9" fill="#000000" opacity="0.12"/>
+
+      <!-- 后轮 -->
+      <g>
+        <circle cx="52" cy="170" r="30" fill="none" stroke="#2e2e2e" stroke-width="6"/>
+        <circle cx="52" cy="170" r="22" fill="none" stroke="#8f8f8f" stroke-width="1.8"/>
+        <g stroke="#a0a0a0" stroke-width="1.5">
+          <line x1="74" y1="170" x2="30" y2="170"/>
+          <line x1="52" y1="148" x2="52" y2="192"/>
+          <line x1="67.6" y1="154.4" x2="36.4" y2="185.6"/>
+          <line x1="67.6" y1="185.6" x2="36.4" y2="154.4"/>
+        </g>
+        <circle cx="52" cy="170" r="4.5" fill="#3a3a3a"/>
+      </g>
+
+      <!-- 前轮 -->
+      <g>
+        <circle cx="198" cy="170" r="30" fill="none" stroke="#2e2e2e" stroke-width="6"/>
+        <circle cx="198" cy="170" r="22" fill="none" stroke="#8f8f8f" stroke-width="1.8"/>
+        <g stroke="#a0a0a0" stroke-width="1.5">
+          <line x1="220" y1="170" x2="176" y2="170"/>
+          <line x1="198" y1="148" x2="198" y2="192"/>
+          <line x1="213.6" y1="154.4" x2="182.4" y2="185.6"/>
+          <line x1="213.6" y1="185.6" x2="182.4" y2="154.4"/>
+        </g>
+        <circle cx="198" cy="170" r="4.5" fill="#3a3a3a"/>
+      </g>
+
+      <!-- 车架 -->
+      <g fill="none" stroke="#c0392b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M125,170 L100,118 L172,110 Z"/>
+        <path d="M125,170 L52,170"/>
+        <path d="M100,118 L52,170"/>
+        <path d="M172,110 L198,170"/>
+        <path d="M172,110 C 180,99 189,94 198,90"/>
+      </g>
+      <ellipse cx="99" cy="116" rx="14" ry="5.5" fill="#2f2f2f"/>
+      <g>
+        <circle cx="125" cy="170" r="8" fill="#ececec" stroke="#666666" stroke-width="2"/>
+        <line x1="125" y1="170" x2="141" y2="184" stroke="#555555" stroke-width="4" stroke-linecap="round"/>
+        <rect x="135" y="181" width="14" height="5" rx="2" fill="#3c3c3c"/>
+      </g>
+      <path d="M192,93 L200,88" stroke="#2f2f2f" stroke-width="8" stroke-linecap="round"/>
+
+      <!-- 腿 -->
+      <g stroke="#e8912a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M106,116 L127,162 L136,178"/>
+        <path d="M93,117 L110,148 L120,166"/>
+      </g>
+      <path d="M132,177 L144,181 L137,186 Z" fill="#e8912a"/>
+      <path d="M116,164 L128,168 L121,173 Z" fill="#e8912a"/>
+
+      <!-- 鹈鹕 -->
+      <path d="M78,78 L53,67 L60,90 L48,103 L82,100 Z" fill="#eef1f4" stroke="#d5dbe1" stroke-width="1.2" stroke-linejoin="round"/>
+      <ellipse cx="112" cy="89" rx="44" ry="33" fill="#fdfdfd" stroke="#dfe4e8" stroke-width="1.5"/>
+      <path d="M131,76 C 145,64 154,52 168,45" stroke="#fdfdfd" stroke-width="22" stroke-linecap="round" fill="none"/>
+      <circle cx="172" cy="42" r="18" fill="#fdfdfd" stroke="#dfe4e8" stroke-width="1.5"/>
+      <path d="M184,47 C 195,74 219,70 229,49 C 217,58 199,55 184,52 Z" fill="#f7c46b"/>
+      <path d="M184,34 C 204,35 222,40 232,45 C 222,50 203,52 184,49 Z" fill="#f0a13a"/>
+      <path d="M186,44 C 202,45 216,45 228,44" stroke="#d98a26" stroke-width="1.2" fill="none"/>
+      <circle cx="177" cy="38" r="3.6" fill="#1d1d1d"/>
+      <circle cx="178.3" cy="36.7" r="1.1" fill="#ffffff"/>
+      <path d="M88,76 C 104,63 132,65 144,81 C 139,99 110,106 92,96 C 86,90 85,82 88,76 Z" fill="#e9edf1" stroke="#cfd6dc" stroke-width="1.4"/>
+      <g stroke="#cfd6dc" stroke-width="1.2" fill="none">
+        <path d="M102,73 C 108,83 111,90 112,97"/>
+        <path d="M117,71 C 122,81 125,88 126,96"/>
+        <path d="M131,73 C 135,81 137,87 138,94"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- 标题 -->
+  <rect width="1200" height="60" fill="url(#titleBand)"/>
+  <text x="600" y="31" text-anchor="middle" dominant-baseline="central" letter-spacing="10" font-size="27" font-weight="600" fill="#f7efe3" font-family="'Noto Sans CJK SC','Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">四季鹈鹕骑自行车</text>
+
+  <g transform="translate(0,60)">
+
+    <!-- ========== 春 ========== -->
+    <g transform="translate(0,0)">
+      <rect width="300" height="680" fill="url(#skySpring)"/>
+      <circle cx="247" cy="104" r="36" fill="#fffdf4" opacity="0.75"/>
+      <circle cx="247" cy="104" r="23" fill="#fff4cf"/>
+
+      <g stroke="#8a5a4b" stroke-width="6" fill="none" stroke-linecap="round">
+        <path d="M-10,76 C 28,70 66,88 114,102"/>
+        <path d="M30,73 C 40,60 52,52 66,45"/>
+        <path d="M76,88 C 86,74 98,66 112,61"/>
+        <path d="M102,98 C 114,95 126,99 136,108"/>
+      </g>
+      <g fill="#ffd3e2">
+        <use href="#blossom" x="24" y="70"/>
+        <use href="#blossom" x="58" y="79"/>
+        <use href="#blossom" x="88" y="89"/>
+        <use href="#blossom" x="112" y="102"/>
+        <use href="#blossom" x="62" y="50"/>
+        <use href="#blossom" x="100" y="64"/>
+        <use href="#blossom" x="130" y="105"/>
+        <use href="#blossom" x="140" y="113" fill="#ffc0d6"/>
+      </g>
+
+      <g fill="#ffc6da" opacity="0.9">
+        <ellipse cx="66" cy="160" rx="5" ry="2.4" transform="rotate(-20 66 160)"/>
+        <ellipse cx="238" cy="196" rx="5" ry="2.4" transform="rotate(25 238 196)"/>
+        <ellipse cx="212" cy="286" rx="4.4" ry="2.2" transform="rotate(8 212 286)"/>
+        <ellipse cx="52" cy="300" rx="5" ry="2.4" transform="rotate(-32 52 300)"/>
+        <ellipse cx="126" cy="236" rx="4.4" ry="2.2" transform="rotate(50 126 236)"/>
+        <ellipse cx="272" cy="336" rx="5" ry="2.4" transform="rotate(-12 272 336)"/>
+      </g>
+
+      <rect y="520" width="300" height="160" fill="url(#groundSpring)"/>
+      <path d="M0,521 H300" stroke="#6fae3d" stroke-width="2" opacity="0.7"/>
+      <g stroke="#4f8f2f" stroke-width="2.4" stroke-linecap="round" fill="none">
+        <path d="M36,521 C 34,512 33,508 31,504"/>
+        <path d="M39,521 C 40,510 41,506 43,502"/>
+        <path d="M42,521 C 39,514 38,510 35,507"/>
+        <path d="M262,521 C 260,512 259,508 257,504"/>
+        <path d="M265,521 C 266,510 267,506 269,502"/>
+        <path d="M268,521 C 265,514 264,510 261,507"/>
+      </g>
+      <g transform="translate(18,518)">
+        <line y2="-14" stroke="#4f8f2f" stroke-width="2"/>
+        <circle cy="-17" r="4.5" fill="#ffffff"/>
+        <circle cy="-17" r="1.8" fill="#ffd93b"/>
+      </g>
+      <g transform="translate(282,516)">
+        <line y2="-16" stroke="#4f8f2f" stroke-width="2"/>
+        <circle cy="-19" r="5" fill="#ffffff"/>
+        <circle cy="-19" r="2" fill="#ffd93b"/>
+      </g>
+
+      <use href="#pelican-bike" transform="translate(26,320)"/>
+
+      <circle cx="150" cy="50" r="21" fill="#ffffff" opacity="0.82"/>
+      <text x="150" y="51" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#d81b60" font-family="'Noto Sans CJK SC','Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">春</text>
+    </g>
+
+    <!-- ========== 夏 ========== -->
+    <g transform="translate(300,0)">
+      <rect width="300" height="680" fill="url(#skySummer)"/>
+      <circle cx="240" cy="100" r="42" fill="#ffe98a" opacity="0.55"/>
+      <circle cx="240" cy="100" r="27" fill="#ffd83d"/>
+
+      <g fill="#ffffff" opacity="0.92">
+        <ellipse cx="66" cy="126" rx="30" ry="13"/>
+        <ellipse cx="88" cy="118" rx="22" ry="15"/>
+        <ellipse cx="110" cy="128" rx="26" ry="12"/>
+      </g>
+      <g fill="#ffffff" opacity="0.8">
+        <ellipse cx="200" cy="198" rx="24" ry="10"/>
+        <ellipse cx="218" cy="192" rx="18" ry="12"/>
+        <ellipse cx="236" cy="200" rx="21" ry="9"/>
+      </g>
+      <path d="M160,168 q 6,-6 12,0 q 6,-6 12,0" stroke="#4a6b7a" stroke-width="2" fill="none" opacity="0.5"/>
+
+      <rect y="520" width="300" height="160" fill="url(#groundSummer)"/>
+      <path d="M0,521 H300" stroke="#2f7d26" stroke-width="2" opacity="0.6"/>
+      <g stroke="#2f7d26" stroke-width="2.4" stroke-linecap="round" fill="none">
+        <path d="M30,521 C 28,512 27,508 25,504"/>
+        <path d="M33,521 C 34,510 35,506 37,502"/>
+        <path d="M272,521 C 270,512 269,508 267,504"/>
+        <path d="M275,521 C 276,510 277,506 279,502"/>
+      </g>
+      <g transform="translate(58,516)">
+        <line y2="-16" stroke="#2f7d26" stroke-width="2"/>
+        <circle cy="-19" r="5" fill="#ffffff"/>
+        <circle cy="-19" r="2" fill="#ffd93b"/>
+      </g>
+      <g transform="translate(254,518)">
+        <line y2="-14" stroke="#2f7d26" stroke-width="2"/>
+        <circle cy="-17" r="4.5" fill="#ffffff"/>
+        <circle cy="-17" r="1.8" fill="#ffd93b"/>
+      </g>
+
+      <use href="#pelican-bike" transform="translate(26,320)"/>
+
+      <circle cx="150" cy="50" r="21" fill="#ffffff" opacity="0.82"/>
+      <text x="150" y="51" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#00796b" font-family="'Noto Sans CJK SC','Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">夏</text>
+    </g>
+
+    <!-- ========== 秋 ========== -->
+    <g transform="translate(600,0)">
+      <rect width="300" height="680" fill="url(#skyAutumn)"/>
+      <circle cx="250" cy="118" r="34" fill="#fff0cf" opacity="0.55"/>
+      <circle cx="250" cy="118" r="21" fill="#ffc46b"/>
+
+      <g stroke="#6f4a35" stroke-width="6" fill="none" stroke-linecap="round">
+        <path d="M-10,76 C 28,70 66,88 114,102"/>
+        <path d="M30,73 C 40,60 52,52 66,45"/>
+        <path d="M76,88 C 86,74 98,66 112,61"/>
+        <path d="M102,98 C 114,95 126,99 136,108"/>
+      </g>
+      <g>
+        <use href="#leaf" transform="translate(28,68) rotate(-40) scale(0.8)" fill="#d2691e"/>
+        <use href="#leaf" transform="translate(62,78) rotate(18) scale(0.85)" fill="#c1440e"/>
+        <use href="#leaf" transform="translate(96,90) rotate(-22) scale(0.8)" fill="#e07b39"/>
+        <use href="#leaf" transform="translate(118,104) rotate(38) scale(0.75)" fill="#b5521f"/>
+        <use href="#leaf" transform="translate(66,46) rotate(-62) scale(0.75)" fill="#e07b39"/>
+        <use href="#leaf" transform="translate(110,61) rotate(10) scale(0.8)" fill="#d2691e"/>
+        <use href="#leaf" transform="translate(136,110) rotate(62) scale(0.75)" fill="#c1440e"/>
+      </g>
+
+      <g>
+        <use href="#leaf" transform="translate(72,186) rotate(20) scale(0.9)" fill="#d2691e"/>
+        <use href="#leaf" transform="translate(232,236) rotate(-30) scale(0.8)" fill="#e07b39"/>
+        <use href="#leaf" transform="translate(196,306) rotate(65) scale(0.85)" fill="#b5521f"/>
+        <use href="#leaf" transform="translate(46,300) rotate(-12) scale(0.75)" fill="#f2a65a"/>
+        <use href="#leaf" transform="translate(268,164) rotate(42) scale(0.8)" fill="#d2691e"/>
+      </g>
+
+      <rect y="520" width="300" height="160" fill="url(#groundAutumn)"/>
+      <path d="M0,521 H300" stroke="#a06a34" stroke-width="2" opacity="0.6"/>
+      <g fill="#8a5a2b" opacity="0.45">
+        <ellipse cx="42" cy="560" rx="7" ry="3" transform="rotate(-14 42 560)"/>
+        <ellipse cx="120" cy="606" rx="7" ry="3" transform="rotate(20 120 606)"/>
+        <ellipse cx="230" cy="572" rx="6" ry="2.6" transform="rotate(-8 230 572)"/>
+        <ellipse cx="66" cy="642" rx="7" ry="3" transform="rotate(12 66 642)"/>
+        <ellipse cx="258" cy="632" rx="6" ry="2.6" transform="rotate(-24 258 632)"/>
+      </g>
+      <g stroke="#7a5327" stroke-width="2.4" stroke-linecap="round" fill="none">
+        <path d="M30,521 C 28,512 27,508 25,504"/>
+        <path d="M33,521 C 34,510 35,506 37,502"/>
+        <path d="M272,521 C 270,512 269,508 267,504"/>
+        <path d="M275,521 C 276,510 277,506 279,502"/>
+      </g>
+
+      <use href="#pelican-bike" transform="translate(26,320)"/>
+
+      <circle cx="150" cy="50" r="21" fill="#ffffff" opacity="0.85"/>
+      <text x="150" y="51" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#e65100" font-family="'Noto Sans CJK SC','Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">秋</text>
+    </g>
+
+    <!-- ========== 冬 ========== -->
+    <g transform="translate(900,0)">
+      <rect width="300" height="680" fill="url(#skyWinter)"/>
+
+      <g fill="#ffffff" opacity="0.85">
+        <circle cx="28" cy="78" r="1.6"/>
+        <circle cx="66" cy="58" r="1.2"/>
+        <circle cx="108" cy="46" r="1.8"/>
+        <circle cx="196" cy="64" r="1.3"/>
+        <circle cx="282" cy="104" r="1.5"/>
+        <circle cx="238" cy="34" r="1.2"/>
+        <circle cx="98" cy="180" r="1.4"/>
+        <circle cx="168" cy="128" r="1.1"/>
+      </g>
+
+      <circle cx="232" cy="96" r="42" fill="#cfe0ff" opacity="0.18"/>
+      <circle cx="232" cy="96" r="27" fill="#f5f8ff"/>
+      <g fill="#e2e9f4">
+        <circle cx="224" cy="88" r="4"/>
+        <circle cx="241" cy="104" r="5"/>
+        <circle cx="229" cy="111" r="3"/>
+        <circle cx="238" cy="85" r="2.4"/>
+      </g>
+
+      <g stroke="#3d3230" stroke-width="9" stroke-linecap="round" fill="none">
+        <path d="M32,520 C 28,474 34,444 42,412"/>
+      </g>
+      <g stroke="#3d3230" stroke-width="5" stroke-linecap="round" fill="none">
+        <path d="M38,468 C 24,452 18,434 14,416"/>
+        <path d="M40,436 C 56,424 66,410 70,396"/>
+        <path d="M42,414 C 36,398 30,390 22,382"/>
+      </g>
+      <g stroke="#eef5ff" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.95">
+        <path d="M40,462 C 26,446 20,430 16,414"/>
+        <path d="M42,430 C 56,418 64,406 68,394"/>
+        <path d="M44,408 C 38,394 32,386 24,378"/>
+      </g>
+      <ellipse cx="34" cy="520" rx="30" ry="8" fill="#ffffff"/>
+
+      <g stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" opacity="0.85">
+        <use href="#snowflake" transform="translate(40,150) scale(1)"/>
+        <use href="#snowflake" transform="translate(86,236) scale(0.8)"/>
+        <use href="#snowflake" transform="translate(128,132) scale(0.9)"/>
+        <use href="#snowflake" transform="translate(182,190) scale(0.75)"/>
+        <use href="#snowflake" transform="translate(240,300) scale(1)"/>
+        <use href="#snowflake" transform="translate(272,180) scale(0.8)"/>
+        <use href="#snowflake" transform="translate(60,320) scale(0.9)"/>
+        <use href="#snowflake" transform="translate(150,248) scale(0.7)"/>
+        <use href="#snowflake" transform="translate(210,328) scale(0.85)"/>
+        <use href="#snowflake" transform="translate(280,240) scale(0.75)"/>
+      </g>
+
+      <rect y="520" width="300" height="160" fill="url(#groundWinter)"/>
+      <ellipse cx="60" cy="524" rx="90" ry="16" fill="#f8fbff"/>
+      <ellipse cx="250" cy="528" rx="80" ry="14" fill="#f8fbff"/>
+      <path d="M0,522 H300" stroke="#cfe0f2" stroke-width="2"/>
+
+      <use href="#pelican-bike" transform="translate(26,320)"/>
+
+      <circle cx="150" cy="50" r="21" fill="#ffffff" opacity="0.88"/>
+      <text x="150" y="51" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#1565c0" font-family="'Noto Sans CJK SC','Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">冬</text>
+    </g>
+
+    <!-- 分栏线 -->
+    <g stroke="#ffffff" stroke-opacity="0.45" stroke-width="2">
+      <line x1="300" y1="0" x2="300" y2="680"/>
+      <line x1="600" y1="0" x2="600" y2="680"/>
+      <line x1="900" y1="0" x2="900" y2="680"/>
+    </g>
+  </g>
+</svg>
